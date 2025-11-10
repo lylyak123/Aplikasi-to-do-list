@@ -1,0 +1,145 @@
+ body { 
+  background-color: #babad1; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Tengah vertikal */
+  align-items: center;     /* Tengah horizontal */
+  text-align: center;
+}
+
+/* ===== JUDUL ===== */
+h1 {
+  color: #2a2a72;
+  margin-bottom: 25px;
+}
+
+/* ===== FORM INPUT ===== */
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  padding: 10px;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* ===== TOMBOL TAMBAH ===== */
+button {
+  padding: 10px 15px;
+  background-color: #576cc7;  
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover { 
+  background-color: #93b9be; 
+}
+
+/* ===== DAFTAR TUGAS ===== */
+ul#taskList {
+  list-style: none;
+  padding: 10px;
+  width: 100%;
+  max-width: 500px;
+  height: 300px;           /* area scroll */
+  overflow-y: auto;        /* scroll aktif */
+  background-color: #f6f6fb;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* ===== ITEM TUGAS ===== */
+li {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-left: 5px solid #ddc1e2;
+  border-radius: 6px;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start; /* biar teks tinggi nggak ganggu tombol */
+  gap: 10px; /* beri jarak aman antara teks dan tombol */
+}
+
+/* Bagian teks tugas */
+li div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1; /* teks menyesuaikan lebar */
+  word-wrap: break-word; /* potong kata panjang */
+  overflow-wrap: break-word; /* jaga agar teks nggak keluar kotak */
+  text-align: left;
+}
+
+
+/* ===== GRUP TOMBOL ===== */
+li .button-group {
+  display: flex;
+}
+
+/* Tombol Edit */
+li .button-group {
+  display: flex;
+  gap: 8px;
+}
+
+li button {
+  padding: 6px 10px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+li button:first-of-type {
+  background-color: #94c1eb; 
+  color: #000;
+}
+
+li button:hover { 
+  background-color: #3c62df; 
+}
+
+/* Tombol Hapus */
+li button:last-of-type {
+  background-color: #f46c6c; 
+  color: #fff;
+}
+
+li button:hover {
+  opacity: 0.8;
+}
+
+
+/* ===== TANGGAL TUGAS ===== */
+.task-date {
+  font-size: 13px;
+  color: #666;
+  margin-top: 4px;
+  font-style: italic;
+}
+
+/* ===== SCROLLBAR ESTETIK (opsional) ===== */
+ul#taskList::-webkit-scrollbar {
+  width: 8px;
+}
+ul#taskList::-webkit-scrollbar-thumb {
+  background: #c4b5fd;
+  border-radius: 6px;
+}
+ul#taskList::-webkit-scrollbar-thumb:hover {
+  background: #a78bfa;
+}
